@@ -1,14 +1,13 @@
 ---
 layout: post
 title:  "OThink-R1: Intrinsic Fast/Slow Thinking Mode Switching for Over-Reasoning Mitigation"
-date:   2026-01-07 15:33:59 +20:00
+date:   2026-01-15 15:33:59 +20:00
 image: /images/OThink-R1.png
 categories: research
 author: "Shengjia Zhang"
 authors: "<strong>Shengjia Zhang*</strong>, Junjie Wu*, Jiawei Chen, Changwang Zhang, Zhe Li, Xingyu Lou, Wangchunshu Zhou, Sheng Zhou, Can Wang, Jun Wang"
-venue: "arxiv"
+venue: "Arxiv 2025"
 arxiv: https://arxiv.org/abs/2506.02397
 code: https://github.com/AgenticIR-Lab/OThink-R1
 ---
 We propose OThink-R1, a hybrid reasoning framework that integrates both fast-thinking and slow-thinking modes within a single large reasoning model and enables automatic mode switching based on problem characteristics.
-
