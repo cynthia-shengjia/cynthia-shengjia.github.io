@@ -1,129 +1,140 @@
-<!DOCTYPE HTML>
-<html lang="en">
+<!DOCTYPE HTML>  
 
-<head>
-  <!-- Google tag (gtag.js) -->
-  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E00L9PT3V9"></script>
-  <script>
-    window.dataLayer = window.dataLayer || [];
-    function gtag(){dataLayer.push(arguments);}
-    gtag('js', new Date());
+<html lang="en">  
 
-    gtag('config', 'G-E00L9PT3V9');
-  </script>
-  <title>{{ site.name }}</title>
+<head>  
+  <!-- Google tag (gtag.js) -->  
+  <script async src="https://www.googletagmanager.com/gtag/js?id=G-E00L9PT3V9"></script>  
+  <script>  
+    window.dataLayer = window.dataLayer || [];  
+    function gtag(){dataLayer.push(arguments);}  
+    gtag('js', new Date());  
 
-  <meta content="text/html; charset=utf-8" http-equiv="Content-Type">
+    gtag('config', 'G-E00L9PT3V9');  
+  </script>  
+  <title>{{ site.name }}</title>  
 
-  <meta name="author" content="{{ site.name }}" />
-  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <meta content="text/html; charset=utf-8" http-equiv="Content-Type">  
 
-  <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/style.css" />
-  <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">
-  <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css">
+  <meta name="author" content="{{ site.name }}" />  
+  <meta name="viewport" content="width=device-width, initial-scale=1">  
 
-</head>
+  <link rel="stylesheet" type="text/css" href="{{ site.baseurl }}/style.css" />  
+  <link rel="canonical" href="{{ page.url | replace:'index.html','' | prepend: site.baseurl | prepend: site.url }}">  
+  <link href="https://fonts.googleapis.com/css?family=Lato:400,700,400italic,700italic" rel="stylesheet" type="text/css">  
 
-<body>
-  <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-    <tr style="padding:0px">
-      <td style="padding:0px">
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-          <tr style="padding:0px">
-            <td style="padding:2.5%;width:60%;vertical-align:middle">
-              <h1>
-                Shengjia (Cynthia) Zhang
-              </h1>
-              <p>
-                I am a Master student at Zhejiang University in <a href="https://zlstwebsite.github.io/Zlst/">ZLST Lab</a>, supervised by Prof. <a href="https://jiawei-chen.github.io">Jiawei Chen</a>.
-              </p>
-              
-              <p style="text-align:center">
-                <a href="mailto:shengjia.zhang@zju.edu.cn"> Email</a> &nbsp;/&nbsp;
-                <a href="https://github.com/cynthia-shengjia">GitHub</a> &nbsp;/&nbsp;
-                <a href="https://scholar.google.com/citations?hl=en&user=LBcgzwUAAAAJ">Google Scholar</a> &nbsp;/&nbsp;
-              </p>
-            </td>
-            <td style="padding:2.5%;width:40%;max-width:40%">
-              <img style="width:100%;max-width:100%" alt="profile photo" src="images/avatar.jpg">
-            </td>
-          </tr>
-        </table>
+</head>  
 
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-          <tr>
-            <td style="padding:2.5%;width:100%;vertical-align:middle">
-              <h2>Research (* denotes equal contribution)</h2>
-              <p>
-                I'm interested in machine learning, large language model.
-              </p>
-            </td>
-          </tr>
-        </table>
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
+<body>  
+  <table style="width:100%;max-width:800px;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">  
+    <tr style="padding:0px">  
+      <td style="padding:0px">  
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">  
+          <tr style="padding:0px">  
+            <td style="padding:2.5%;width:60%;vertical-align:middle">  
+              <h1>  
+                Shengjia (Cynthia) Zhang  
+              </h1>  
+              <p>  
+                I am a Master student at Zhejiang University in <a href="https://zlstwebsite.github.io/Zlst/">ZLST Lab</a>, supervised by Prof. <a href="https://jiawei-chen.github.io">Jiawei Chen</a>.  
+              </p>  
+                
+              <p style="text-align:center">  
+                <a href="mailto:shengjia.zhang@zju.edu.cn"> Email</a> &nbsp;/&nbsp;  
+                <a href="https://github.com/cynthia-shengjia">GitHub</a> &nbsp;/&nbsp;  
+                <a href="https://scholar.google.com/citations?hl=en&user=LBcgzwUAAAAJ">Google Scholar</a> &nbsp;/&nbsp;  
+              </p>  
+            </td>  
+            <td style="padding:2.5%;width:40%;max-width:40%">  
+              <img style="width:100%;max-width:100%" alt="profile photo" src="images/avatar.jpg">  
+            </td>  
+          </tr>  
+        </table>  
 
-          {% for post in site.posts %}
-          {% for cat in post.categories %}
-          {% if cat == 'research' %}
-          <tr>
-            <td style="padding:2.5%;width:25%;vertical-align:middle;min-width:120px">
-              <img src="/tn{{post.image}}" alt="project image" style="width:auto; height:auto; max-width:100%;" />
-            </td>
-            <td style="padding:2.5%;width:75%;vertical-align:middle">
-              <h3>{{post.title}}</h3>
-              <br>
-              {{post.authors}}
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">  
+          <tr>  
+            <td style="padding:2.5%;width:100%;vertical-align:middle">  
+              <h2>Research (* denotes equal contribution)</h2>  
+              <p>  
+                I'm interested in machine learning, large language model.  
+              </p>  
+            </td>  
+          </tr>  
+        </table>  
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">  
 
-              <br>
-              <em>{{post.venue}}</em>, {{ post.date | date: "%Y" }}
-              <br>
-              {% if post.arxiv %}
-              <a href="{{post.arxiv}}">arxiv</a> /
-              {% endif %}
-              {% if post.video %}
-              <a href="{{post.video}}">video</a> /
-              {% endif %}
-              {% if post.code %}
-              <a href="{{post.code}}">code</a> /
-              {% endif %}
-              {% if post.poster %}
-              <a href="{{post.poster}}">poster</a> /
-              {% endif %}
-              {% if post.slides %}
-              <a href="{{post.slides}}">slides</a> /
-              {% endif %}
-              {% if post.website %}
-              <a href="{{post.website}}">website</a> /
-              {% endif %}
-              {% if post.youtube %}
-              <a href="{{post.youtube}}">youtube</a> /
-              {% endif %}
-              <p></p>
-              {{ post.excerpt }}
-            </td>
-          </tr>
-          {% endif %}
-          {% endfor %}
-          {% endfor %}
-        </table>
-        
-        
+          {% for post in site.posts %}  
+          {% for cat in post.categories %}  
+          {% if cat == 'research' %}  
+          <tr>  
+            <td style="padding:2.5%;width:25%;vertical-align:middle;min-width:120px">  
+              <img src="/tn{{post.image}}" alt="project image" style="width:auto; height:auto; max-width:100%;" />  
+            </td>  
+            <td style="padding:2.5%;width:75%;vertical-align:middle">  
+              <h3>{{post.title}}</h3>  
+              <br>  
+              {{post.authors}}  
 
-        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">
-          <tr>
-            <td style="padding:0px">
-              <br>
-              <p style="text-align:center;font-size:small;">
-                Design and source code from <a style="font-size:small;" href="https://jonbarron.info">Jon Barron's website</a>
-              </p>
-            </td>
-          </tr>
-        </table>
+              <br>  
+              <em>{{post.venue}}</em>, {{ post.date | date: "%Y" }}  
+              <br>  
+              {% if post.arxiv %}  
+              <a href="{{post.arxiv}}">arxiv</a> /  
+              {% endif %}  
+              {% if post.video %}  
+              <a href="{{post.video}}">video</a> /  
+              {% endif %}  
+              {% if post.code %}  
+              <a href="{{post.code}}">code</a> /  
+              {% endif %}  
+              {% if post.poster %}  
+              <a href="{{post.poster}}">poster</a> /  
+              {% endif %}  
+              {% if post.slides %}  
+              <a href="{{post.slides}}">slides</a> /  
+              {% endif %}  
+              {% if post.website %}  
+              <a href="{{post.website}}">website</a> /  
+              {% endif %}  
+              {% if post.youtube %}  
+              <a href="{{post.youtube}}">youtube</a> /  
+              {% endif %}  
+              <p></p>  
+              {{ post.excerpt }}  
+            </td>  
+          </tr>  
+          {% endif %}  
+          {% endfor %}  
+          {% endfor %}  
+        </table>  
+          
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">  
+          <tr>  
+            <td style="padding:2.5%;width:100%;vertical-align:middle">  
+              <h2>Awards</h2>  
+              <p>  
+                <strong>2025 National Scholarship</strong>, Zhejiang University
+                <br>
+                <span style="font-size:small;color:#666;">Ministry of Education of the People's Republic of China</span>
+              </p>  
+            </td>  
+          </tr>  
+        </table>  
 
-      </td>
-    </tr>
-  </table>
-</body>
+        <table style="width:100%;border:0px;border-spacing:0px;border-collapse:separate;margin-right:auto;margin-left:auto;">  
+          <tr>  
+            <td style="padding:0px">  
+              <br>  
+              <p style="text-align:center;font-size:small;">  
+                Design and source code from <a style="font-size:small;" href="https://jonbarron.info">Jon Barron's website</a>  
+              </p>  
+            </td>  
+          </tr>  
+        </table>  
+
+      </td>  
+    </tr>  
+  </table>  
+</body>  
 
 </html>
-
