@@ -5,7 +5,7 @@ date:   2026-01-26 15:33:59 +20:00
 image: /images/Talos.png
 categories: research
 author: "Shengjia Zhang"
-authors: "<strong>Shengjia Zhang^*</strong>, Weiqin Yang^*, Jiawei Chen, Peng Wu, Yuegang Sun, Gang Wang, Qihao Shi, Can Wang"
+authors: "<strong>Shengjia Zhang*</strong>, Weiqin Yang*, Jiawei Chen, Peng Wu, Yuegang Sun, Gang Wang, Qihao Shi, Can Wang"
 venue: "WWW 2026"
 code: https://github.com/cynthia-shengjia/WWW-2026-Talos
 ---
