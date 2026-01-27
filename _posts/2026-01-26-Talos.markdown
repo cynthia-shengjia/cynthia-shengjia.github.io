@@ -9,5 +9,7 @@ authors: "<strong>Shengjia Zhang*</strong>, Weiqin Yang*, Jiawei Chen, Peng Wu, 
 venue: "WWW 2026"
 code: https://github.com/cynthia-shengjia/WWW-2026-Talos
 ---
+<span style="color:red;">Unfortunately, this work is rejected by NeurIPS 2025 with high scores 5545 (5 denotes accept, 4 denotes weak accept, the maximum score is 6).</span>
+<br><br>
 We propose Talos, a recommendation loss which optimizes Top-K accuracy in recommender systems. Talos leverages a quantile technique, which aviods the complex ranking comparison, to smoothly optimizes Top-K accuracy.
 
