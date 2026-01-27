@@ -9,5 +9,6 @@ authors: "<strong>Shengjia Zhang*</strong>, Junjie Wu*, Jiawei Chen, Changwang Z
 venue: "Arxiv 2025"
 arxiv: https://arxiv.org/abs/2506.02397
 code: https://github.com/AgenticIR-Lab/OThink-R1
+media: https://mp.weixin.qq.com/s/08Vetm4AZd8z8c_jEv-wEw 
 ---
 We propose OThink-R1, a hybrid reasoning framework that integrates both fast-thinking and slow-thinking modes within a single large reasoning model and enables automatic mode switching based on problem characteristics.
