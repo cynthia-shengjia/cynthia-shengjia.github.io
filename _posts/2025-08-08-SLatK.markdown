@@ -1,0 +1,13 @@
+---
+layout: post
+title:  "Breaking the Top-K Barrier: Advancing Top-K Ranking Metrics Optimization in Recommender Systems"
+date:   2025-08-08 15:33:59 +20:00
+image: /images/SLatK.png
+categories: research
+author: "Shengjia Zhang"
+authors: "Weiqin Yang, Jiawei Chen, <strong>Shengjia Zhang</strong>, Peng Wu, Yuegang Sun, Yan Feng, Chun Chen, Can Wang"
+venue: "KDD 2025"
+arxiv: https://arxiv.org/abs/2508.05673
+code: https://github.com/Tiny-Snow/IR-Benchmark
+---
+We propose a SL@K, a surrogate loss for optimizing NDCG@K in recommender systems.
