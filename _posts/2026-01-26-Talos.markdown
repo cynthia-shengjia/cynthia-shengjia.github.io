@@ -7,6 +7,7 @@ categories: research
 author: "Shengjia Zhang"
 authors: "<strong>Shengjia Zhang*</strong>, Weiqin Yang*, Jiawei Chen, Peng Wu, Yuegang Sun, Gang Wang, Qihao Shi, Can Wang"
 venue: "WWW 2026"
+arxiv: https://arxiv.org/abs/2601.19276
 code: https://github.com/cynthia-shengjia/WWW-2026-Talos
 ---
 <span style="color:red;">Unfortunately, this work is rejected by NeurIPS 2025 with high scores 5545 (5 denotes accept, 4 denotes weak accept, the maximum score is 6).</span>
