@@ -1,0 +1,11 @@
+{% assign paper = include.paper %}
+<ul class="inline-links publication-links" aria-label="Publication resources">
+  {% if paper.arxiv %}<li><a href="{{ paper.arxiv }}">arXiv</a></li>{% endif %}
+  {% if paper.code %}<li><a href="{{ paper.code }}">Code</a></li>{% endif %}
+  {% if paper.website %}<li><a href="{{ paper.website }}">Project</a></li>{% endif %}
+  {% if paper.media %}<li><a href="{{ paper.media }}">Media</a></li>{% endif %}
+  {% if paper.video %}<li><a href="{{ paper.video }}">Video</a></li>{% endif %}
+  {% if paper.poster %}<li><a href="{{ paper.poster }}">Poster</a></li>{% endif %}
+  {% if paper.slides %}<li><a href="{{ paper.slides }}">Slides</a></li>{% endif %}
+  {% if paper.youtube %}<li><a href="{{ paper.youtube }}">YouTube</a></li>{% endif %}
+</ul>

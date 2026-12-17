@@ -1,7 +1,7 @@
 ---
 layout: post
 title:  "Advancing Loss Functions in Recommender Systems: A Comparative Study with a Rényi Divergence-Based Solution"
-date:   2025-02-12 15:33:59 +20:00
+date:   2025-02-12 15:33:59 +08:00
 image: /images/DrRL.png
 categories: research
 author: "Shengjia Zhang"
@@ -10,4 +10,4 @@ venue: "AAAI 2025"
 arxiv: https://arxiv.org/abs/2506.15120
 code: https://github.com/cynthia-shengjia/AAAI-2025-DrRL
 ---
-We propose a new robust recommendation loss function DrRL, tailored for recommender systems. 
+We propose a new robust recommendation loss function DrRL, tailored for recommender systems.

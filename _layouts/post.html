@@ -1,3 +1,17 @@
 ---
 layout: default
 ---
+
+<article class="publication-page">
+  <p class="back-link"><a href="{{ '/' | relative_url }}#research">&larr; All research</a></p>
+  <h2>{{ page.title }}</h2>
+  <p class="publication-authors">{{ page.authors }}</p>
+  <p class="publication-venue">{{ page.venue }}</p>
+  {% include publication-links.html paper=page %}
+  {% if page.image %}
+  <figure class="publication-figure">
+    <img src="{{ page.image | prepend: '/tn' | relative_url }}" alt="Method overview for {{ page.title | escape }}" loading="lazy">
+  </figure>
+  {% endif %}
+  {{ content }}
+</article>

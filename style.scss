@@ -1,105 +1,377 @@
 ---
 ---
 
-//
-// IMPORTS
-//
+:root {
+  color-scheme: light;
+  --text: #5c6e74;
+  --heading: #163541;
+  --link: #0067fb;
+  --rule: #e9edef;
+}
 
-//@import "reset";
-//@import "variables";
-// Syntax highlighting @import is at the bottom of this file
+*,
+*::before,
+*::after {
+  box-sizing: border-box;
+}
 
-/**************/
-/* BASE RULES */
-/**************/
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 32px;
+  -webkit-text-size-adjust: 100%;
+}
+
+body {
+  margin: 0;
+  background: #fff;
+  color: var(--text);
+  font-family: "Roboto", "Helvetica Neue", Arial, sans-serif;
+  font-size: 17px;
+  line-height: 1.65;
+  -webkit-font-smoothing: antialiased;
+}
+
 a {
-  color: #1772d0;
+  color: var(--link);
+  background-image: linear-gradient(var(--link), var(--link));
+  background-repeat: no-repeat;
+  background-position: 0 100%;
+  background-size: 100% 0%;
+  text-decoration: none;
+  text-underline-offset: 4px;
+  -webkit-box-decoration-break: clone;
+  box-decoration-break: clone;
+  transition: background-size 0.3s ease, color 0.3s ease;
+}
+
+a:hover,
+a:focus-visible,
+.site-name a:hover,
+.site-name a:focus-visible {
+  background-size: 100% 100%;
+  color: #fff;
   text-decoration: none;
 }
 
-a:focus,
-a:hover {
-  color: #f09228;
-  text-decoration: none;
+a:focus-visible {
+  outline: 2px solid var(--link);
+  outline-offset: 5px;
+  border-radius: 1px;
 }
 
-body,
-td,
-th,
-tr,
-p,
-a {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
-  font-display: auto;
+::selection {
+  background: var(--link);
+  color: #fff;
 }
 
-strong {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
-  font-display: auto;
+h1,
+h2,
+h3 {
+  color: var(--heading);
+  font-weight: 400;
+  line-height: 1.45;
 }
 
 h2 {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 22px;
-  font-display: auto;
-  font-weight: normal;
-  padding: 0px;
-  margin: 0px;
-  display:inline; 
+  margin: 0 0 20px;
+  font-size: 25px;
 }
 
-h3 {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 14px;
+p {
+  margin: 0 0 18px;
+}
+
+strong {
+  color: var(--heading);
+  font-weight: 500;
+}
+
+img {
+  display: block;
+  max-width: 100%;
+  height: auto;
+}
+
+.site-container {
+  width: 100%;
+  max-width: 760px;
+  margin: 0 auto;
+  padding: 88px 30px 56px;
+}
+
+.site-header {
+  margin-bottom: 54px;
+}
+
+.site-name {
+  margin: 0 0 23px;
+  font-family: "Roboto Mono", "SFMono-Regular", Consolas, monospace;
+  font-size: 20px;
+  font-weight: 400;
+  letter-spacing: -0.6px;
+}
+
+.site-name a {
+  color: var(--heading);
+}
+
+.inline-links {
+  display: flex;
+  flex-wrap: wrap;
+  align-items: baseline;
+  gap: 0 10px;
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.inline-links li:not(:last-child)::after {
+  content: "/";
+  margin-left: 10px;
+  color: #849196;
+}
+
+.site-nav {
+  font-size: 17px;
+}
+
+.about {
+  display: flow-root;
+}
+
+.portrait {
+  float: right;
+  width: 210px;
+  margin: 5px 0 24px 36px;
+}
+
+.about-links {
+  margin-top: 24px;
+  font-size: 16px;
+}
+
+.content-section {
+  margin-top: 58px;
+}
+
+.interests-list {
+  margin: 0;
+  padding-left: 24px;
+}
+
+.interests-list li {
+  padding-left: 5px;
+}
+
+.interests-list li + li {
+  margin-top: 18px;
+}
+
+.interests-list strong {
   font-weight: 700;
-  font-display: auto;
-  padding: 0px;
-  margin: 0px;
-  display:inline; 
 }
 
-h1 {
-  font-family: 'Lato', Verdana, Helvetica, sans-serif;
-  font-size: 32px;
-  font-weight: normal;
-  font-display: auto;
-  text-align: center;
-  padding: 0px;
-  margin-block-start: 14px;
-  margin-block-end: 14px;
-  margin-left: 0px;
-  margin-right: 0px;
-
+.section-intro {
+  margin-bottom: 28px;
 }
 
-.one {
-  width: 160px;
-  height: 160px;
-  position: relative;
+.contribution-note {
+  margin-top: -14px;
+  margin-bottom: 30px;
+  color: var(--text);
+  font-size: 14px;
 }
 
-.two {
-  width: 160px;
-  height: 160px;
+.publication-list,
+.award-list {
+  margin: 0;
+  padding: 0;
+  list-style: none;
+}
+
+.publication + .publication {
+  margin-top: 32px;
+}
+
+.publication h3 {
+  margin: 0 0 7px;
+  font-size: 18px;
+  font-weight: 500;
+  line-height: 1.5;
+}
+
+.publication-authors,
+.publication-venue,
+.publication-summary,
+.publication-links {
+  font-size: 15px;
+  line-height: 1.65;
+}
+
+.publication-authors {
+  margin-bottom: 3px;
+}
+
+.publication-venue {
+  margin-bottom: 9px;
+  color: var(--heading);
+  font-style: italic;
+}
+
+.publication-summary p {
+  margin: 0 0 8px;
+}
+
+.award + .award {
+  margin-top: 23px;
+}
+
+.award-heading {
+  display: grid;
+  grid-template-columns: 48px minmax(0, 1fr);
+  gap: 15px;
+}
+
+.award-year {
+  padding-top: 2px;
+  color: var(--text);
+  font-family: "Roboto Mono", "SFMono-Regular", Consolas, monospace;
+  font-size: 14px;
+}
+
+.award h3 {
+  margin: 0 0 3px;
+  font-size: 17px;
+  font-weight: 500;
+}
+
+.award p,
+.award .inline-links {
+  margin: 0;
+  font-size: 14px;
+}
+
+.award .inline-links {
+  margin-top: 5px;
+}
+
+.site-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 10px 20px;
+  margin-top: 64px;
+  padding-top: 23px;
+  border-top: 1px solid var(--rule);
+  font-size: 13px;
+}
+
+.site-footer p {
+  margin: 0;
+}
+
+.site-footer .design-credit {
+  width: 100%;
+  font-size: 12px;
+}
+
+.publication-page h2 {
+  font-size: 27px;
+}
+
+.publication-figure {
+  margin: 32px 0;
+}
+
+.back-link {
+  margin-bottom: 25px;
+  font-size: 15px;
+}
+
+.skip-link {
   position: absolute;
-  transition: opacity .2s ease-in-out;
-  -moz-transition: opacity .2s ease-in-out;
-  -webkit-transition: opacity .2s ease-in-out;
+  top: 12px;
+  left: 20px;
+  padding: 6px 12px;
+  transform: translateY(-180%);
+  background-color: #fff;
 }
 
-.fade {
-  transition: opacity .2s ease-in-out;
-  -moz-transition: opacity .2s ease-in-out;
-  -webkit-transition: opacity .2s ease-in-out;
+.skip-link:focus {
+  transform: translateY(0);
 }
 
-span.highlight {
-  background-color: #ffffd0;
+.visually-hidden {
+  position: absolute;
+  width: 1px;
+  height: 1px;
+  padding: 0;
+  overflow: hidden;
+  clip-path: inset(50%);
+  white-space: nowrap;
 }
 
-// Settled on moving the import of syntax highlighting to the bottom of the CSS
-// ... Otherwise it really bloats up the top of the CSS file and makes it difficult to find the start
-//@import "highlights";
-//@import "svg-icons";
+@media (max-width: 600px) {
+  .site-container {
+    padding: 44px 24px 32px;
+  }
+
+  .site-header {
+    margin-bottom: 36px;
+  }
+
+  .site-name {
+    font-size: 18px;
+    letter-spacing: -0.5px;
+  }
+
+  .portrait {
+    width: 34%;
+    margin: 5px 0 16px 22px;
+  }
+
+  .content-section {
+    margin-top: 42px;
+  }
+
+  .publication + .publication {
+    margin-top: 29px;
+  }
+
+  .site-footer {
+    flex-direction: column;
+    align-items: flex-start;
+    margin-top: 45px;
+  }
+}
+
+@media (max-width: 380px) {
+  .site-container {
+    padding-right: 20px;
+    padding-left: 20px;
+  }
+
+  .portrait {
+    float: none;
+    width: 140px;
+    margin: 0 0 25px;
+  }
+
+  .inline-links {
+    column-gap: 8px;
+  }
+
+  .inline-links li:not(:last-child)::after {
+    margin-left: 8px;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+
+  a {
+    transition: none;
+  }
+}

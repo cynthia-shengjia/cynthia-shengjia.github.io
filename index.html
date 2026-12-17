@@ -1,0 +1,73 @@
+---
+layout: default
+---
+
+<section class="about" id="about" aria-labelledby="about-heading">
+  <h2 class="visually-hidden" id="about-heading">About</h2>
+  <img class="portrait" src="{{ site.avatar | relative_url }}" alt="Portrait of Shengjia Zhang" width="1130" height="1501" fetchpriority="high">
+  <p>I began my master's studies at <a href="https://www.zju.edu.cn/english/">Zhejiang University</a> in 2024 in the <a href="https://zlstwebsite.github.io/Zlst/">ZLST Lab</a>. I received my bachelor's degree from Chongqing University.</p>
+  <p>I transitioned to the Ph.D. program in September 2026 and am now a third-year Ph.D. student at Zhejiang University, supervised by Prof. <a href="https://jiawei-chen.github.io/">Jiawei Chen</a>.</p>
+  <p>Contact: <a href="mailto:{{ site.footer-links.email }}">{{ site.footer-links.email }}</a></p>
+  <ul class="inline-links about-links" aria-label="Academic profiles">
+    <li><a href="{{ site.scholar_url }}">Google Scholar</a></li>
+    <li><a href="https://github.com/{{ site.footer-links.github }}">GitHub</a></li>
+    <li><a href="{{ '/resume/shengjia_zhang_resume.pdf' | relative_url }}">CV</a></li>
+  </ul>
+</section>
+
+<section class="content-section" id="interests" aria-labelledby="interests-heading">
+  <h2 id="interests-heading">Interests</h2>
+  <ol class="interests-list">
+    <li><strong>Infra.</strong> I see infrastructure as a foundation of modern AI.</li>
+    <li><strong>Reinforcement learning.</strong> I am interested in reinforcement learning for large language models, particularly how it can improve reasoning and decision-making.</li>
+  </ol>
+</section>
+
+<section class="content-section" id="research" aria-labelledby="research-heading">
+  <h2 id="research-heading">Research</h2>
+  <p class="section-intro">My recent work focuses on loss functions and Top-K ranking optimization for recommender systems.</p>
+  <p class="contribution-note">* denotes equal contribution.</p>
+
+  <ul class="publication-list">
+    {% for post in site.categories.research %}
+    <li class="publication">
+      <article aria-labelledby="publication-{{ forloop.index }}">
+        <h3 id="publication-{{ forloop.index }}"><a href="{% if post.arxiv %}{{ post.arxiv }}{% else %}{{ post.url | relative_url }}{% endif %}">{{ post.title }}</a></h3>
+        <p class="publication-authors">{{ post.authors }}</p>
+        <p class="publication-venue">{{ post.venue }}</p>
+        <div class="publication-summary">{{ post.excerpt }}</div>
+        {% include publication-links.html paper=post %}
+      </article>
+    </li>
+    {% endfor %}
+  </ul>
+</section>
+
+<section class="content-section" id="awards" aria-labelledby="awards-heading">
+  <h2 id="awards-heading">Awards</h2>
+  <ul class="award-list">
+    <li class="award">
+      <div class="award-heading">
+        <span class="award-year">2025</span>
+        <div>
+          <h3>National Scholarship</h3>
+          <p>Zhejiang University · Ministry of Education of the People's Republic of China</p>
+        </div>
+      </div>
+    </li>
+    <li class="award">
+      <div class="award-heading">
+        <span class="award-year">2022</span>
+        <div>
+          <h3>Outstanding Winner &amp; Frank Giordano Award</h3>
+          <p>Mathematical Contest in Modeling (MCM) · 1 / 15,105</p>
+          <p>Consortium for Mathematics and Its Applications (COMAP)</p>
+          <ul class="inline-links" aria-label="MCM award documents">
+            <li><a href="{{ '/files/MCM_certificate.pdf' | relative_url }}">Certificate</a></li>
+            <li><a href="https://mcmicm.org.cn/wp-content/uploads/2024/11/1733717574-2022_MCM_Problem_A_results.pdf">Official results</a></li>
+          </ul>
+        </div>
+      </div>
+    </li>
+  </ul>
+</section>

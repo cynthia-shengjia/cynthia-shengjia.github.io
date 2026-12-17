@@ -1,7 +1,7 @@
 ---
 layout: post
-title:  "Talos: Optimizing Top-K Accuracy in Reommender Systems"
-date:   2026-01-26 15:33:59 +20:00
+title:  "Talos: Optimizing Top-K Accuracy in Recommender Systems"
+date:   2026-01-26 15:33:59 +08:00
 image: /images/Talos.png
 categories: research
 author: "Shengjia Zhang"
@@ -10,5 +10,5 @@ venue: "WWW 2026"
 arxiv: https://arxiv.org/abs/2601.19276
 code: https://github.com/cynthia-shengjia/WWW-2026-Talos
 ---
-We propose Talos, a recommendation loss which optimizes Top-K accuracy in recommender systems. Talos leverages a quantile technique, which aviods the complex ranking comparison, to smoothly optimizes Top-K accuracy.
+We propose Talos, a recommendation loss that optimizes Top-K accuracy. A quantile-based approach avoids complex ranking comparisons and enables smooth optimization in recommender systems.
 
